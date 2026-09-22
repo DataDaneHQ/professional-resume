@@ -8,7 +8,7 @@ I walk into broken, expensive, manual processes and automate them out of existen
 
 **Selected deliverables:**
 
-- Transcription pipeline processing ~3,500 enforcement call recordings — locally   hosted, privacy-preserving, speaker-labelled, zero manual intervention  
+- Transcription pipeline processing thousands of enforcement call recordings — locally   hosted, privacy-preserving, speaker-labelled, zero manual intervention  
 - Annual retailer reporting cycle — weeks of manual effort automated to a 10-minute rerun  
 - 12-day regulatory validation workflow reduced to 3 days  
 - Organisation's first locally-deployed, multi-model AI pipeline  
