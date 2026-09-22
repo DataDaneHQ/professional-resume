@@ -23,4 +23,4 @@ To download, click the download button on the PDF preview page.
 
 <img src="01_Documents/Resume_download.png" alt="Download Instructions"/>
 
-*Last updated: May 2026*
+*Last updated: Sep 2026*
