@@ -17,7 +17,7 @@ I walk into broken, expensive, manual processes and automate them out of existen
 
 <br>
 
-[Click here to view the PDF](01_Documents/Resume%20-%20Dane%20Tipene%202025-26.pdf)
+[Click here to view the PDF](01_Documents/Resume%20-%20Dane%20Tipene%202026-27.pdf)
 
 To download, click the download button on the PDF preview page.
 
